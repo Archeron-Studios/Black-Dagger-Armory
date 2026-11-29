@@ -1101,6 +1101,30 @@ class cfgWeapons {
 			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Torch_CO.paa"
 		};
 	};
+
+	class BDA_Armor_Cross: BDA_Armor_RF {
+		author = "Rib";
+		displayName = "M52D Body Armor (S. Cross)";
+		hiddenSelectionsTextures[] = {
+			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
+			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
+			"BDA_Armor\BDA_Legs\data\BDA_Legs_Cross_CO.paa",
+			"optre_unsc_units\army\data\ghillie_woodland_co",
+			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Cross_CO.paa"
+		};
+	};
+
+	class BDA_Armor_King: BDA_Armor_RF {
+		author = "Rib";
+		displayName = "M52D Body Armor (A. King)";
+		hiddenSelectionsTextures[] = {
+			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
+			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
+			"BDA_Armor\BDA_Legs\data\BDA_Legs_CO.paa",
+			"optre_unsc_units\army\data\ghillie_woodland_co",
+			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_King_CO.paa"
+		};
+	};
 	//end
 };
 class cfgMods {

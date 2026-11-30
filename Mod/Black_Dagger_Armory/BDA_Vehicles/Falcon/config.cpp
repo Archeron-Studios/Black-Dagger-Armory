@@ -294,8 +294,8 @@ class CfgVehicles {
 				displayName = "Romeo610";
 				author = "Griffin";
 				textures[] = {
-					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_test_m_co.paa",
-					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_test_a_co.paa",
+					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_610_m_co.paa",
+					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_610_a_co.paa",
 					"\BDA_Vehicles\data\falcon\Night\BDA_Falc_blk_i_co.paa",
 					"\optre_vehicles_air\falcon\data\falcon_glass_ca.paa", 
 					"\optre_vehicles_air\falcon\data\falcon_glass_ca.paa", 
@@ -1351,8 +1351,8 @@ class CfgVehicles {
 				displayName = "Romeo610";
 				author = "Griffin";
 				textures[] = {
-					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_test_m_co.paa",
-					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_test_a_co.paa",
+					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_610_m_co.paa",
+					"\BDA_Vehicles\data\falcon\customs\BDA_Falc_610_a_co.paa",
 					"\BDA_Vehicles\data\falcon\Night\BDA_Falc_blk_i_co.paa",
 					"\optre_vehicles_air\falcon\data\falcon_glass_ca.paa", 
 					"\optre_vehicles_air\falcon\data\falcon_glass_ca.paa", 

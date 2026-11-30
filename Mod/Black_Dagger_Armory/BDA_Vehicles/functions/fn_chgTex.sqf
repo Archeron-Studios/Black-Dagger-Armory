@@ -38,7 +38,7 @@ switch (_vehCamo) do {
 		};
 		systemChat "Applying blackout texture";
 	};
-		case "BDA_Pelican_W610": {
+	case "BDA_Pelican_W610": {
 		if(_vehClass isEqualTo "BDA_UNSC_D77_TC_Pelican_Single" or _vehClass isEqualTo "BDA_UNSC_D77_TC_Pelican") then 
 		{
 			_tarVeh setObjectTextureGlobal [0, "\BDA_Vehicles\data\customs\Pelican\BDA_610_body_co.paa"];

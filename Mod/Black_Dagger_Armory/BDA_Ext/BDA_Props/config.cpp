@@ -67,241 +67,266 @@ class CfgVehicles {
         displayName = "[BDA] Supply Pod (Ammo)";
         transportMaxWeapons = 100;
 		transportMaxMagazines = 1000;
+		transportMaxBackpacks = 10;
 		maximumLoad = 20000;
 		supplyRadius = 2.000000;
 		armor = 15000;
-        class TransportMagazines {};
-        class TransportWeapons {};
+        class TransportWeapons {
+            class xx_OPTRE_M7 {
+                weapon = "OPTRE_M7";
+                count = 2;
+            };
+            class xx_DMNS_M96_LAW {
+                weapon = "DMNS_M96_LAW";
+                count = 5;
+            };
+            class xx_BDA_RifleBaseAR {
+                weapon = "BDA_RifleBaseAR";
+                count = 4;
+            };
+        };
+        class TransportMagazines {
+            class xx_1Rnd_HE_Grenade_shell {
+                magazine = "1Rnd_HE_Grenade_shell";
+                count = 100;
+            };
+            class xx_OPTRE_12Rnd_8Gauge_Slugs {
+                magazine = "OPTRE_12Rnd_8Gauge_Slugs";
+                count = 30;
+            };
+            class xx_OPTRE_4Rnd_145x114_APFSDS_Mag {
+                magazine = "OPTRE_4Rnd_145x114_APFSDS_Mag";
+                count = 60;
+            };
+            class xx_OPTRE_4Rnd_145x114_APFSDS_Mag_D {
+                magazine = "OPTRE_4Rnd_145x114_APFSDS_Mag_D";
+                count = 60;
+            };
+            class xx_OPTRE_M41_Twin_HEAT_G {
+                magazine = "OPTRE_M41_Twin_HEAT_G";
+                count = 20;
+            };
+            class xx_OPTRE_M9_Frag {
+                magazine = "OPTRE_M9_Frag";
+                count = 20;
+            };
+            class xx_C12_Remote_Mag {
+                magazine = "C12_Remote_Mag";
+                count = 8;
+            };
+            class xx_C7_Remote_Mag {
+                magazine = "C7_Remote_Mag";
+                count = 16;
+            };
+            class xx_OPTRE_M41_Twin_HEAT_SACLOS {
+                magazine = "OPTRE_M41_Twin_HEAT_SACLOS";
+                count = 20;
+            };
+            class xx_OPTRE_1Rnd_Smoke_Grenade_shell {
+                magazine = "OPTRE_1Rnd_Smoke_Grenade_shell";
+                count = 20;
+            };
+            class xx_OPTRE_1Rnd_SmokeRed_Grenade_shell {
+                magazine = "OPTRE_1Rnd_SmokeRed_Grenade_shell";
+                count = 10;
+            };
+            class xx_OPTRE_1Rnd_SmokeBlue_Grenade_shell {
+                magazine = "OPTRE_1Rnd_SmokeBlue_Grenade_shell";
+                count = 15;
+            };
+            class xx_OPTRE_M2_Smoke_Blue {
+                magazine = "OPTRE_M2_Smoke_Blue";
+                count = 15;
+            };
+            class xx_OPTRE_M2_Smoke_Red {
+                magazine = "OPTRE_M2_Smoke_Red";
+                count = 10;
+            };
+            class xx_OPTRE_SpLaser_Battery_Launcher {
+                magazine = "OPTRE_SpLaser_Battery_Launcher";
+                count = 6;
+            };
+            class xx_ACE_HuntIR_M203 {
+                magazine = "ACE_HuntIR_M203";
+                count = 20;
+            };
+            class xx_ACE_40mm_Flare_white {
+                magazine = "ACE_40mm_Flare_white";
+                count = 20;
+            };
+            class xx_3Rnd_HE_Grenade_shell {
+                magazine = "3Rnd_HE_Grenade_shell";
+                count = 60;
+            };
+            class xx_TCF_36Rnd_95x40_Mag_JHPT {
+                magazine = "TCF_36Rnd_95x40_Mag_JHPT";
+                count = 60;
+            };
+            class xx_TCF_15Rnd_762x51_Mag_JHPT {
+                magazine = "TCF_15Rnd_762x51_Mag_JHPT";
+                count = 60;
+            };
+            class xx_OPTRE_M2_Smoke {
+                magazine = "OPTRE_M2_Smoke";
+                count = 25;
+            };
+            class xx_OPTRE_60Rnd_762x51_Mag_Tracer {
+                magazine = "OPTRE_60Rnd_762x51_Mag_Tracer";
+                count = 60;
+            };
+            class xx_OPTRE_15Rnd_762x51_Mag_Tracer {
+                magazine = "OPTRE_15Rnd_762x51_Mag_Tracer";
+                count = 60;
+            };
+            class xx_SmokeShellGreen {
+                magazine = "SmokeShellGreen";
+                count = 10;
+            };
+            class xx_SmokeShellPurple {
+                magazine = "SmokeShellPurple";
+                count = 10;
+            };
+            class xx_UGL_FlareGreen_F {
+                magazine = "UGL_FlareGreen_F";
+                count = 5;
+            };
+            class xx_UGL_FlareRed_F {
+                magazine = "UGL_FlareRed_F";
+                count = 5;
+            };
+            class xx_UGL_FlareYellow_F {
+                magazine = "UGL_FlareYellow_F";
+                count = 5;
+            };
+            class xx_3Rnd_Smoke_Grenade_shell {
+                magazine = "3Rnd_Smoke_Grenade_shell";
+                count = 10;
+            };
+            class xx_3Rnd_SmokeRed_Grenade_shell {
+                magazine = "3Rnd_SmokeRed_Grenade_shell";
+                count = 5;
+            };
+            class xx_3Rnd_SmokeBlue_Grenade_shell {
+                magazine = "3Rnd_SmokeBlue_Grenade_shell";
+                count = 10;
+            };
+            class xx_ACE_40mm_Flare_red {
+                magazine = "ACE_40mm_Flare_red";
+                count = 10;
+            };
+            class xx_ACE_40mm_Flare_green {
+                magazine = "ACE_40mm_Flare_green";
+                count = 10;
+            };
+            class xx_OPTRE_3Rnd_Smoke_Grenade_shell {
+                magazine = "OPTRE_3Rnd_Smoke_Grenade_shell";
+                count = 10;
+            };
+            class xx_OPTRE_3Rnd_SmokeRed_Grenade_shell {
+                magazine = "OPTRE_3Rnd_SmokeRed_Grenade_shell";
+                count = 5;
+            };
+            class xx_OPTRE_3Rnd_SmokeBlue_Grenade_shell {
+                magazine = "OPTRE_3Rnd_SmokeBlue_Grenade_shell";
+                count = 10;
+            };
+            class xx_ATMine_Range_Mag {
+                magazine = "ATMine_Range_Mag";
+                count = 12;
+            };
+            class xx_1Rnd_Smoke_Grenade_shell {
+                magazine = "1Rnd_Smoke_Grenade_shell";
+                count = 20;
+            };
+            class xx_1Rnd_SmokeRed_Grenade_shell {
+                magazine = "1Rnd_SmokeRed_Grenade_shell";
+                count = 5;
+            };
+            class xx_1Rnd_SmokeBlue_Grenade_shell {
+                magazine = "1Rnd_SmokeBlue_Grenade_shell";
+                count = 10;
+            };
+            class xx_OPTRE_12Rnd_8Gauge_Pellets {
+                magazine = "OPTRE_12Rnd_8Gauge_Pellets";
+                count = 30;
+            };
+            class xx_TCF_60Rnd_762x51_Mag_JHPT {
+                magazine = "TCF_60Rnd_762x51_Mag_JHPT";
+                count = 60;
+            };
+            class xx_OPTRE_200Rnd_95x40_Box_Tracer_Yellow {
+                magazine = "OPTRE_200Rnd_95x40_Box_Tracer_Yellow";
+                count = 25;
+            };
+            class xx_TCF_200Rnd_95x40_Box_JHPT {
+                magazine = "TCF_200Rnd_95x40_Box_JHPT";
+                count = 25;
+            };
+            class xx_TCF_60Rnd_5x23mm_Mag_HVT {
+                magazine = "TCF_60Rnd_5x23mm_Mag_HVT";
+                count = 20;
+            };
+            class xx_TCF_60Rnd_5x23mm_Mag_JHPT {
+                magazine = "TCF_60Rnd_5x23mm_Mag_JHPT";
+                count = 20;
+            };
+            class xx_OPTRE_36Rnd_95x40_Mag_Tracer {
+                magazine = "OPTRE_36Rnd_95x40_Mag_Tracer";
+                count = 60;
+            };
+            class xx_APERSMineDispenser_Mag {
+                magazine = "APERSMineDispenser_Mag";
+                count = 18;
+            };
+            class xx_TCF_6Rnd_8Gauge_Beanbag {
+                magazine = "TCF_6Rnd_8Gauge_Beanbag";
+                count = 5;
+            };
+            class xx_OPTRE_12Rnd_127x40_Mag_Tracer {
+                magazine = "OPTRE_12Rnd_127x40_Mag_Tracer";
+                count = 20;
+            };
+            class xx_Pike_MiniMissileUGL {
+                magazine = "Pike_MiniMissileUGL";
+                count = 20;
+            };
+            class xx_Pike_MiniMissileATUGL {
+                magazine = "Pike_MiniMissileATUGL";
+                count = 20;
+            };
+            class xx_MA_363_Sticky_Charge {
+                magazine = "MA_363_Sticky_Charge";
+                count = 10;
+            };
+            class xx_SatchelCharge_Remote_Mag {
+                magazine = "SatchelCharge_Remote_Mag";
+                count = 6;
+            };
+            class xx_OPTRE_400Rnd_762x51_M118_M247A1_Box {
+                magazine = "OPTRE_400Rnd_762x51_M118_M247A1_Box";
+                count = 15;
+            };
+            class xx_OPTRE_S108_SAM_AA {
+                magazine = "OPTRE_S108_SAM_AA";
+                count = 20;
+            };
+        };
 		class TransportItems {
             class xx_ACE_M26_Clacker {
                 name = "ACE_M26_Clacker";
                 count = 3;
             };
-            class xx_OPTRE_M7 {
-                name = "OPTRE_M7";
-                count = 2;
-            };
-            class xx_DMNS_M96_LAW {
-                name = "DMNS_M96_LAW";
-                count = 5;
-            };
-            class xx_BDA_RifleBaseAR {
-                name = "BDA_RifleBaseAR";
-                count = 4;
-            };
-            class xx_1Rnd_HE_Grenade_shell {
-                name = "1Rnd_HE_Grenade_shell";
-                count = 100;
-            };
-            class xx_OPTRE_12Rnd_8Gauge_Slugs {
-                name = "OPTRE_12Rnd_8Gauge_Slugs";
-                count = 30;
-            };
-            class xx_OPTRE_4Rnd_145x114_APFSDS_Mag {
-                name = "OPTRE_4Rnd_145x114_APFSDS_Mag";
-                count = 60;
-            };
-            class xx_OPTRE_4Rnd_145x114_APFSDS_Mag_D {
-                name = "OPTRE_4Rnd_145x114_APFSDS_Mag_D";
-                count = 60;
-            };
-            class xx_OPTRE_M41_Twin_HEAT_G {
-                name = "OPTRE_M41_Twin_HEAT_G";
-                count = 20;
-            };
-            class xx_OPTRE_M9_Frag {
-                name = "OPTRE_M9_Frag";
-                count = 20;
-            };
-            class xx_C12_Remote_Mag {
-                name = "C12_Remote_Mag";
-                count = 8;
-            };
-            class xx_C7_Remote_Mag {
-                name = "C7_Remote_Mag";
-                count = 16;
-            };
-            class xx_OPTRE_M41_Twin_HEAT_SACLOS {
-                name = "OPTRE_M41_Twin_HEAT_SACLOS";
-                count = 20;
-            };
-            class xx_OPTRE_1Rnd_Smoke_Grenade_shell {
-                name = "OPTRE_1Rnd_Smoke_Grenade_shell";
-                count = 20;
-            };
-            class xx_OPTRE_1Rnd_SmokeRed_Grenade_shell {
-                name = "OPTRE_1Rnd_SmokeRed_Grenade_shell";
-                count = 10;
-            };
-            class xx_OPTRE_1Rnd_SmokeBlue_Grenade_shell {
-                name = "OPTRE_1Rnd_SmokeBlue_Grenade_shell";
-                count = 15;
-            };
-            class xx_OPTRE_M2_Smoke_Blue {
-                name = "OPTRE_M2_Smoke_Blue";
-                count = 15;
-            };
-            class xx_OPTRE_M2_Smoke_Red {
-                name = "OPTRE_M2_Smoke_Red";
-                count = 10;
-            };
-            class xx_OPTRE_SpLaser_Battery_Launcher {
-                name = "OPTRE_SpLaser_Battery_Launcher";
-                count = 6;
-            };
-            class xx_ACE_HuntIR_M203 {
-                name = "ACE_HuntIR_M203";
-                count = 20;
-            };
-            class xx_ACE_40mm_Flare_white {
-                name = "ACE_40mm_Flare_white";
-                count = 20;
-            };
-            class xx_3Rnd_HE_Grenade_shell {
-                name = "3Rnd_HE_Grenade_shell";
-                count = 60;
-            };
-            class xx_TCF_36Rnd_95x40_Mag_JHPT {
-                name = "TCF_36Rnd_95x40_Mag_JHPT";
-                count = 60;
-            };
-            class xx_TCF_15Rnd_762x51_Mag_JHPT {
-                name = "TCF_15Rnd_762x51_Mag_JHPT";
-                count = 60;
-            };
-            class xx_OPTRE_M2_Smoke {
-                name = "OPTRE_M2_Smoke";
-                count = 25;
-            };
-            class xx_TCF_400Rnd_762x51_Box_APT {
-                name = "TCF_400Rnd_762x51_Box_APT";
-                count = 10;
-            };
-            class xx_OPTRE_60Rnd_762x51_Mag_Tracer {
-                name = "OPTRE_60Rnd_762x51_Mag_Tracer";
-                count = 60;
-            };
-            class xx_OPTRE_15Rnd_762x51_Mag_Tracer {
-                name = "OPTRE_15Rnd_762x51_Mag_Tracer";
-                count = 60;
-            };
-            class xx_SmokeShellGreen {
-                name = "SmokeShellGreen";
-                count = 10;
-            };
-            class xx_SmokeShellPurple {
-                name = "SmokeShellPurple";
-                count = 10;
-            };
-            class xx_UGL_FlareGreen_F {
-                name = "UGL_FlareGreen_F";
-                count = 5;
-            };
-            class xx_UGL_FlareRed_F {
-                name = "UGL_FlareRed_F";
-                count = 5;
-            };
-            class xx_UGL_FlareYellow_F {
-                name = "UGL_FlareYellow_F";
-                count = 5;
-            };
-            class xx_3Rnd_Smoke_Grenade_shell {
-                name = "3Rnd_Smoke_Grenade_shell";
-                count = 10;
-            };
-            class xx_3Rnd_SmokeRed_Grenade_shell {
-                name = "3Rnd_SmokeRed_Grenade_shell";
-                count = 5;
-            };
-            class xx_3Rnd_SmokeBlue_Grenade_shell {
-                name = "3Rnd_SmokeBlue_Grenade_shell";
-                count = 10;
-            };
-            class xx_ACE_40mm_Flare_red {
-                name = "ACE_40mm_Flare_red";
-                count = 10;
-            };
-            class xx_ACE_40mm_Flare_green {
-                name = "ACE_40mm_Flare_green";
-                count = 10;
-            };
-            class xx_OPTRE_3Rnd_Smoke_Grenade_shell {
-                name = "OPTRE_3Rnd_Smoke_Grenade_shell";
-                count = 10;
-            };
-            class xx_OPTRE_3Rnd_SmokeRed_Grenade_shell {
-                name = "OPTRE_3Rnd_SmokeRed_Grenade_shell";
-                count = 5;
-            };
-            class xx_OPTRE_3Rnd_SmokeBlue_Grenade_shell {
-                name = "OPTRE_3Rnd_SmokeBlue_Grenade_shell";
-                count = 10;
-            };
-            class xx_ATMine_Range_Mag {
-                name = "ATMine_Range_Mag";
-                count = 12;
-            };
-            class xx_1Rnd_Smoke_Grenade_shell {
-                name = "1Rnd_Smoke_Grenade_shell";
-                count = 20;
-            };
-            class xx_1Rnd_SmokeRed_Grenade_shell {
-                name = "1Rnd_SmokeRed_Grenade_shell";
-                count = 5;
-            };
-            class xx_1Rnd_SmokeBlue_Grenade_shell {
-                name = "1Rnd_SmokeBlue_Grenade_shell";
-                count = 10;
-            };
-            class xx_OPTRE_12Rnd_8Gauge_Pellets {
-                name = "OPTRE_12Rnd_8Gauge_Pellets";
-                count = 30;
-            };
-            class xx_TCF_60Rnd_762x51_Mag_JHPT {
-                name = "TCF_60Rnd_762x51_Mag_JHPT";
-                count = 60;
-            };
-            class xx_OPTRE_200Rnd_95x40_Box_Tracer_Yellow {
-                name = "OPTRE_200Rnd_95x40_Box_Tracer_Yellow";
-                count = 25;
-            };
-            class xx_TCF_200Rnd_95x40_Box_JHPT {
-                name = "TCF_200Rnd_95x40_Box_JHPT";
-                count = 25;
-            };
-            class xx_TCF_60Rnd_5x23mm_Mag_HVT {
-                name = "TCF_60Rnd_5x23mm_Mag_HVT";
-                count = 20;
-            };
-            class xx_TCF_60Rnd_5x23mm_Mag_JHPT {
-                name = "TCF_60Rnd_5x23mm_Mag_JHPT";
-                count = 20;
-            };
-            class xx_OPTRE_36Rnd_95x40_Mag_Tracer {
-                name = "OPTRE_36Rnd_95x40_Mag_Tracer";
-                count = 60;
-            };
-            class xx_APERSMineDispenser_Mag {
-                name = "APERSMineDispenser_Mag";
-                count = 18;
-            };
-            class xx_TCF_6Rnd_8Gauge_Beanbag {
-                name = "TCF_6Rnd_8Gauge_Beanbag";
-                count = 5;
-            };
-            class xx_OPTRE_12Rnd_127x40_Mag_Tracer {
-                name = "OPTRE_12Rnd_127x40_Mag_Tracer";
-                count = 20;
-            };
-            class xx_Pike_MiniMissileUGL {
-                name = "Pike_MiniMissileUGL";
-                count = 20;
-            };
-            class xx_Pike_MiniMissileATUGL {
-                name = "Pike_MiniMissileATUGL";
-                count = 20;
-            };
 		};
+        class TransportBackpacks {
+            class xx_OPTRE_AIE_486H_Bag_Weapon_Low_Single {
+                backpack = "OPTRE_AIE_486H_Bag_Weapon_Low_Single";
+                count = 1;
+            };
+            class xx_OPTRE_M250_Low_Bag_Weapon_UNSC_Single {
+                backpack = "OPTRE_M250_Low_Bag_Weapon_UNSC_Single";
+                count = 1;
+            };
+        };
     };
 
     class BDA_Medical_SupplyPod: OPTRE_Ammo_SupplyPod_Medical {
@@ -313,14 +338,23 @@ class CfgVehicles {
 		editorSubcategory="BDA_ESC_Props";
         displayName = "[BDA] Supply Pod (Medical)";
 		maximumLoad = 10000;
-		class TransportMagazines {};
 		class TransportWeapons {};
+		class TransportMagazines {
+            class xx_ACE_painkillers {
+                magazine = "ACE_painkillers";
+                count = 6;
+            };
+            class xx_OPTRE_FC_BubbleShield {
+                magazine = "OPTRE_FC_BubbleShield";
+                count = 1;
+            };
+        };
 		class TransportItems {
 			class xx_ACE_fieldDressing {
                 name = "ACE_fieldDressing";
                 count = 50;
             };
-            class xx_ACE_ElasticBandage {
+            class xx_ACE_elasticBandage {
                 name = "ACE_elasticBandage";
                 count = 200;
             };
@@ -329,50 +363,47 @@ class CfgVehicles {
                 count = 200;
             };
             class xx_ACE_quikclot {
-                name = "ACE_Quikclot";
+                name = "ACE_quikclot";
                 count = 50;
             };
-            class xx_ACE_Epinephrine {
-                name = "ACE_Epinephrine";
+            class xx_ACE_epinephrine {
+                name = "ACE_epinephrine";
                 count = 12;
             };
-            class xx_ACE_Morphine {
-                name = "ACE_Morphine";
+            class xx_ACE_morphine {
+                name = "ACE_morphine";
                 count = 12;
             };
-            class xx_ACE_Painkillers {
-                name = "ACE_painkillers";
-                count = 6;
+            class xx_ACE_salineIV {
+                name = "ACE_salineIV";
+                count = 30;
             };
-            class xx_ACE_SalineIV {
-                name = "ACE_SalineIV";
+            class xx_ACE_salineIV_500 {
+                name = "ACE_salineIV_500";
+                count = 30;
+            };
+            class xx_ACE_salineIV_250 {
+                name = "ACE_salineIV_250";
+                count = 30;
+            };
+            class xx_ACE_splint {
+                name = "ACE_splint";
                 count = 20;
             };
-            class xx_ACE_SalineIV_500 {
-                name = "ACE_SalineIV_500";
-                count = 25;
-            };
-            class xx_ACE_SalineIV_250 {
-                name = "ACE_SalineIV_250";
-                count = 25;
-            };
-            class xx_ACE_Splint {
-                name = "ACE_Splint";
-                count = 20;
-            };
-            class xx_ACE_Tourniquet {
+            class xx_ACE_tourniquet {
                 name = "ACE_tourniquet";
                 count = 20;
             };
-            class xx_ACE_SurgicalKit {
+            class xx_ACE_surgicalKit {
                 name = "ACE_surgicalKit";
                 count = 1;
             };
-            class xx_OPTRE_Bubble_Shield {
-                name = "OPTRE_FC_BubbleShield";
-                count = 1;
+            class xx_ACE_painkillers_Item {
+                name = "ACE_painkillers_Item";
+                count = 10;
             };
 		};
+        class TransportBackpacks {};
     };
 
     class BDA_Ammo_Pioneer_SupplyPod: OPTRE_Ammo_SupplyPod_Empty {
@@ -389,53 +420,72 @@ class CfgVehicles {
 		maximumLoad = 20000;
 		supplyRadius = 2.000000;
 		armor = 15000;
-        class TransportBackpacks {};
-        class TransportMagazines {};
-        class TransportWeapons {};
+        class TransportWeapons {
+            class xx_TCF_M57_Pilum_b {
+                weapon = "TCF_M57_Pilum_b";
+                count = 1;
+            };
+        };
+        class TransportMagazines {
+            class xx_TCF_2Rnd_50x137_PEN {
+                magazine = "TCF_2Rnd_50x137_PEN";
+                count = 8;
+            };
+            class xx_TCF_2Rnd_50x137_THERMO {
+                magazine = "TCF_2Rnd_50x137_THERMO";
+                count = 8;
+            };
+            class xx_TCF_2Rnd_50x137_HEAT {
+                magazine = "TCF_2Rnd_50x137_HEAT";
+                count = 8;
+            };
+            class xx_OPTRE_36Rnd_95x40_Mag {
+                magazine = "OPTRE_36Rnd_95x40_Mag";
+                count = 40;
+            };
+            class xx_OPTRE_60Rnd_762x51_Mag {
+                magazine = "OPTRE_60Rnd_762x51_Mag";
+                count = 40;
+            };
+            class xx_PHEN_HALO_Flamethrower_Mag_300Rnd_M7057 {
+                magazine = "PHEN_HALO_Flamethrower_Mag_300Rnd_M7057";
+                count = 8;
+            };
+            class xx_ACE_M84 {
+                magazine = "ACE_M84";
+                count = 20;
+            };
+            class xx_OPTRE_c7_remote_throwable_sticky_mag {
+                magazine = "OPTRE_c7_remote_throwable_sticky_mag";
+                count = 20;
+            };
+            class xx_GRL45_6rnd_HE {
+                magazine = "GRL45_6rnd_HE";
+                count = 20;
+            };
+            class xx_GRL45_6rnd_Impact_White {
+                magazine = "GRL45_6rnd_Impact_White";
+                count = 10;
+            };
+            class xx_MA_363_Sticky_Charge {
+                magazine = "MA_363_Sticky_Charge";
+                count = 10;
+            };
+        };
         class TransportItems {
-           class _xx_ACE_Fortify {
+            class xx_ACE_Fortify {
                 name = "ACE_Fortify";
                 count = 2;
             };
-            class _xx_TCF_2Rnd_50x137_PEN {
-                name = "TCF_2Rnd_50x137_PEN";
-                count = 8;
+        };
+        class TransportBackpacks {
+            class xx_OPTRE_M37_HMG_Bag_Weapon_Single {
+                backpack = "OPTRE_M37_HMG_Bag_Weapon_Single";
+                count = 2;
             };
-            class _xx_TCF_2Rnd_50x137_THERMO {
-                name = "TCF_2Rnd_50x137_THERMO";
-                count = 8;
-            };
-            class _xx_TCF_2Rnd_50x137_HEAT {
-                name = "TCF_2Rnd_50x137_HEAT";
-                count = 8;
-            };
-            class _xx_OPTRE_36Rnd_95x40_Mag {
-                name = "OPTRE_36Rnd_95x40_Mag";
-                count = 40;
-            };
-            class _xx_OPTRE_60Rnd_762x51_Mag {
-                name = "OPTRE_60Rnd_762x51_Mag";
-                count = 40;
-            };
-            class _xx_PHEN_HALO_Flamethrower_Mag_300Rnd_M7057 {
-                name = "PHEN_HALO_Flamethrower_Mag_300Rnd_M7057";
-                count = 8;
-            };
-            class _xx_ACE_M84 {
-                name = "ACE_M84";
-                count = 20;
-            };
-            class _xx_OPTRE_c7_remote_throwable_sticky_mag {
-                name = "OPTRE_c7_remote_throwable_sticky_mag";
-                count = 20;
-            };
-            class _xx_OPTRE_M37_HMG_Bag_Weapon_Single {
-                name = "OPTRE_M37_HMG_Bag_Weapon_Single";
-                count = 3;
-            };
-            class _xx_TCF_M57_Pilum_B {
-                name = "TCF_M57_Pilum_B";
-                count = 1;
+            class xx_OPTRE_M460_AGL_Bag_Weapon_Low_Single {
+                backpack = "OPTRE_M460_AGL_Bag_Weapon_Low_Single";
+                count = 2;
             };
         };
     };

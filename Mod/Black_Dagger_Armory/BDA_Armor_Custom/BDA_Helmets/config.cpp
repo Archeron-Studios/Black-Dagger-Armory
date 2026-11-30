@@ -2880,7 +2880,7 @@ class cfgWeapons {
 
 	class BDA_CH252D_Yumiko_Helmet: BDA_CH252D_Helmet {
 		author="Byrne";
-		displayName="CH252D Helmet (S. Yumiko";
+		displayName="CH252D Helmet (S. Yumiko)";
 		hiddenSelectionsTextures[]= {
 			"BDA_Armor_Custom\BDA_Helmets\data\BDA_Helmet_Yumiko_CO.paa",
 			"BDA_Armor\BDA_Helmets\data\visors\BDA_Visor_Command_CO.paa",

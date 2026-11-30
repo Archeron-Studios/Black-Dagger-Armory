@@ -612,7 +612,7 @@ class CfgVehicles {
 							"OPTRE_AN_ALE_407_198Rnd_Chaff_Pylon",
 							"OPTRE_SearchLight_Pylon"
 						};
-					}
+					};
 				};
             };
 		};
@@ -1152,7 +1152,7 @@ class CfgVehicles {
 							"OPTRE_AN_ALE_407_198Rnd_Chaff_Pylon",
 							"OPTRE_SearchLight_Pylon"
 						};
-					}
+					};
 				};
             };
 		};

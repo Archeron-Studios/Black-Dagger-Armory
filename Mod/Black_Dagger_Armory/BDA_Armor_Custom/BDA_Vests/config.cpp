@@ -99,7 +99,7 @@ class cfgWeapons {
 				"BDA_Armor_Custom\BDA_Vests\data\BDA_Armor_Mustang_CO.paa",
 				"BDA_Armor\BDA_Legs\data\BDA_Legs_CO.paa",
 				"optre_unsc_units\army\data\ghillie_woodland_co",
-				"BDA_Armor\BDA_Vests\data\BDA_M52D_Armor_Scythe_CO.paa"
+				"BDA_Armor\BDA_Vests\data\BDA_M52D_Armor_P1_CO.paa"
 			};
 		};
 	};
@@ -569,7 +569,7 @@ class cfgWeapons {
 				"BDA_Armor_Custom\BDA_Vests\data\BDA_Armor_Griffin_CO.paa",
 				"BDA_Armor_Custom\BDA_Legs\data\BDA_Legs_Griffin_CO.paa",
 				"optre_unsc_units\army\data\ghillie_woodland_co",
-				"BDA_Armor\BDA_Vests\data\BDA_M52D_Armor_Griffin_CO.paa"
+				"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Griffin_CO.paa"
 			};
 		};
 	};
@@ -945,11 +945,11 @@ class cfgWeapons {
 	};
 
 	class BDA_Armor_Monocle: BDA_Armor_DM {
-		author = "Monocle";
+		author = "Rib";
 		displayName = "M52D Body Armor (D. Monocle)";
 		hiddenSelectionsTextures[]= {
 			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
-			"BDA_Armor\BDA_Vests\data\BDA_Armor_S3_CO.paa",
+			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
 			"BDA_Armor\BDA_Legs\data\BDA_Legs_CO.paa",
 			"optre_unsc_units\army\data\ghillie_woodland_co",
 			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Monocle_CO.paa"
@@ -1083,7 +1083,7 @@ class cfgWeapons {
 		displayName = "M52D Body Armor (C. Magnum)";
 		hiddenSelectionsTextures[] = {
 			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
-			"BDA_Armor\BDA_Vests\data\BDA_Armor_S6_CO.paa",
+			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
 			"BDA_Armor\BDA_Legs\data\BDA_Legs_CO.paa",
 			"optre_unsc_units\army\data\ghillie_woodland_co",
 			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Magnum_CO.paa"
@@ -1095,7 +1095,7 @@ class cfgWeapons {
 		displayName = "M52D Body Armor (C. Torch)";
 		hiddenSelectionsTextures[] = {
 			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
-			"BDA_Armor\BDA_Vests\data\BDA_Armor_S6_CO.paa",
+			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
 			"BDA_Armor\BDA_Legs\data\BDA_Legs_CO.paa",
 			"optre_unsc_units\army\data\ghillie_woodland_co",
 			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Torch_CO.paa"
@@ -1108,7 +1108,7 @@ class cfgWeapons {
 		hiddenSelectionsTextures[] = {
 			"BDA_Armor\BDA_Vests\data\BDA_Vest_CO.paa",
 			"BDA_Armor\BDA_Vests\data\BDA_Armor_CO.paa",
-			"BDA_Armor\BDA_Legs\data\BDA_Legs_Cross_CO.paa",
+			"BDA_Armor_Custom\BDA_Legs\data\BDA_Legs_Cross_CO.paa",
 			"optre_unsc_units\army\data\ghillie_woodland_co",
 			"BDA_Armor_Custom\BDA_Vests\data\BDA_M52D_Armor_Cross_CO.paa"
 		};
